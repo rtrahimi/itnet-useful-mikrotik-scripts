@@ -61,10 +61,8 @@
 /ip firewall address-list add list=Auto-Block address=31.43.185.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=31.56.19.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=31.56.52.0/23 comment=iTNet-spanhaus.org-BlackList
-/ip firewall address-list add list=Auto-Block address=31.56.209.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=31.57.37.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=31.57.184.0/23 comment=iTNet-spanhaus.org-BlackList
-/ip firewall address-list add list=Auto-Block address=31.57.216.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=31.59.163.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=31.76.32.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=31.129.49.0/24 comment=iTNet-spanhaus.org-BlackList
@@ -222,7 +220,6 @@
 /ip firewall address-list add list=Auto-Block address=65.166.249.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=65.205.64.0/22 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=65.216.208.0/21 comment=iTNet-spanhaus.org-BlackList
-/ip firewall address-list add list=Auto-Block address=66.6.59.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=66.198.225.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=67.219.208.0/20 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=69.33.250.0/23 comment=iTNet-spanhaus.org-BlackList
@@ -246,9 +243,9 @@
 /ip firewall address-list add list=Auto-Block address=77.81.86.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=77.81.89.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=77.83.36.0/22 comment=iTNet-spanhaus.org-BlackList
-/ip firewall address-list add list=Auto-Block address=77.90.154.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=77.90.185.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=77.109.3.0/24 comment=iTNet-spanhaus.org-BlackList
+/ip firewall address-list add list=Auto-Block address=77.239.124.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=78.40.143.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=78.108.119.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=78.153.140.0/24 comment=iTNet-spanhaus.org-BlackList
@@ -660,7 +657,6 @@
 /ip firewall address-list add list=Auto-Block address=138.219.172.0/22 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=138.226.236.0/23 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=138.241.0.0/16 comment=iTNet-spanhaus.org-BlackList
-/ip firewall address-list add list=Auto-Block address=138.249.125.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=139.183.192.0/18 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=140.82.64.0/19 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=140.82.96.0/20 comment=iTNet-spanhaus.org-BlackList
@@ -695,8 +691,6 @@
 /ip firewall address-list add list=Auto-Block address=148.185.0.0/16 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=148.248.0.0/16 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=149.18.83.0/24 comment=iTNet-spanhaus.org-BlackList
-/ip firewall address-list add list=Auto-Block address=149.57.11.0/24 comment=iTNet-spanhaus.org-BlackList
-/ip firewall address-list add list=Auto-Block address=149.57.16.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=150.10.0.0/16 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=150.22.128.0/17 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=150.25.0.0/16 comment=iTNet-spanhaus.org-BlackList
@@ -917,7 +911,6 @@
 /ip firewall address-list add list=Auto-Block address=185.215.132.0/22 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=185.215.247.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=185.218.16.0/24 comment=iTNet-spanhaus.org-BlackList
-/ip firewall address-list add list=Auto-Block address=185.230.14.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=185.232.45.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=185.235.167.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=185.237.104.0/24 comment=iTNet-spanhaus.org-BlackList
@@ -1588,10 +1581,8 @@
 /ip firewall address-list add list=Auto-Block address=216.238.36.0/22 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=216.250.16.0/20 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=217.60.77.0/24 comment=iTNet-spanhaus.org-BlackList
-/ip firewall address-list add list=Auto-Block address=217.60.102.0/23 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=217.60.195.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=217.60.197.0/24 comment=iTNet-spanhaus.org-BlackList
-/ip firewall address-list add list=Auto-Block address=217.60.199.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=217.60.241.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=217.60.250.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=217.69.174.0/24 comment=iTNet-spanhaus.org-BlackList
