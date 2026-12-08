@@ -495,8 +495,7 @@
 /ip firewall address-list add list=NO-VPN address=89.45.126.0/23 comment=iTNet-NoVPN
 /ip firewall address-list add list=NO-VPN address=89.45.152.0/21 comment=iTNet-NoVPN
 /ip firewall address-list add list=NO-VPN address=89.45.230.0/23 comment=iTNet-NoVPN
-/ip firewall address-list add list=NO-VPN address=89.46.28.0/23 comment=iTNet-NoVPN
-/ip firewall address-list add list=NO-VPN address=89.46.30.0/24 comment=iTNet-NoVPN
+/ip firewall address-list add list=NO-VPN address=89.46.28.0/22 comment=iTNet-NoVPN
 /ip firewall address-list add list=NO-VPN address=89.46.44.0/23 comment=iTNet-NoVPN
 /ip firewall address-list add list=NO-VPN address=89.46.60.0/23 comment=iTNet-NoVPN
 /ip firewall address-list add list=NO-VPN address=89.46.94.0/23 comment=iTNet-NoVPN
