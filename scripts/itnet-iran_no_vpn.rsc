@@ -1876,4 +1876,5 @@
 /ip firewall address-list add list=NO-VPN address=217.172.96.0/19 comment=iTNet-NoVPN
 /ip firewall address-list add list=NO-VPN address=217.174.16.0/20 comment=iTNet-NoVPN
 /ip firewall address-list add list=NO-VPN address=217.198.190.0/24 comment=iTNet-NoVPN
+/ip firewall address-list add list=NO-VPN address=217.217.66.0/24 comment=iTNet-NoVPN
 /ip firewall address-list add list=NO-VPN address=217.218.0.0/15 comment=iTNet-NoVPN
