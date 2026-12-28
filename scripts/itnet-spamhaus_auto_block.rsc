@@ -423,7 +423,6 @@
 /ip firewall address-list add list=Auto-Block address=95.129.80.0/21 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=95.155.168.0/22 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=95.155.174.0/23 comment=iTNet-spanhaus.org-BlackList
-/ip firewall address-list add list=Auto-Block address=95.164.131.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=95.164.162.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=95.169.180.0/24 comment=iTNet-spanhaus.org-BlackList
 /ip firewall address-list add list=Auto-Block address=96.31.94.0/24 comment=iTNet-spanhaus.org-BlackList
